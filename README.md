@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # 🌌 AgenticOS: The Autonomous Pattern Engine
 
@@ -116,7 +116,7 @@ Our dashboard is meticulously engineered to provide an "Expert-Level $50k" aesth
 
 *"Code is the foundation. Patterns are the design. AgenticOS is the standard."*
 
-[GitHub](https://github.com/m-shamim09/awesome-agent-patterns) · [Documentation](docs/) · [Discussions](https://github.com/m-shamim09/awesome-agent-patterns)
+[GitHub](https://github.com/taha-codes09/awesome-agent-patterns) · [Documentation](docs/) · [Discussions](https://github.com/taha-codes09/awesome-agent-patterns)
 
 </div>
 
